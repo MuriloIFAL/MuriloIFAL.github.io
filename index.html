@@ -262,6 +262,7 @@
     <script>
         const form = document.querySelector("#contact-form")
         const submitBtn = form.querySelector('button[type="submit"]');
+        const formData = new FormData(form)
         
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
