@@ -208,6 +208,21 @@ h2 {
     font-size: 0.9rem;
 }
 
+
+#fundo-particulas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+.pagina {
+    position: relative;
+    z-index: 1;
+}
+
 @media (max-width: 640px) {
     .pagina {
         grid-template-columns: 1fr;
