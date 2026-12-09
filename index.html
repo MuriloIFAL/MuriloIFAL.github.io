@@ -4,15 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <link rel="icon" type="image/gif" href="/foto/undertale.gif">
-
     <title>Página Pessoal - Murilo Marques</title>
-
     <link rel="stylesheet" href="./estilo.css">
 </head>
 
 <body>
+
+    <div id="fundo-particulas"></div>
 
     <div class="pagina">
 
@@ -43,7 +42,6 @@
             </div>
         </header>
 
-
         <main class="principal">
 
             <section id="sobre" class="cartao">
@@ -59,7 +57,6 @@
                 </p>
 
             </section>
-
 
             <section id="projetos" class="cartao">
 
@@ -107,7 +104,6 @@
 
                     </article>
 
-
                     <article class="projeto">
 
                         <h3>Formulários</h3>
@@ -148,7 +144,6 @@
 
                     </article>
 
-
                     <article class="projeto">
 
                         <h3>Página de Loja</h3>
@@ -180,7 +175,6 @@
 
         </main>
 
-
         <aside class="lateral">
 
             <section class="cartao">
@@ -196,7 +190,6 @@
                 </ul>
 
             </section>
-
 
             <section id="contato" class="cartao">
 
@@ -223,24 +216,22 @@
             </section>
 
             <section id="mensagem" class="cartao">
-            <h2>Me mande uma mensagem!!</h2>
-        
-            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-                <input type="hidden" name="access_key" value="476d0ba6-4e0c-4059-988a-628e18ddd7f7">
-                
-                <label for="nome">Seu nome:</label> <br>
-                <input type="text" id="nome" name="name" placeholder="Digite seu nome" required>
-        
-                <label for="texto-mensagem">Mensagem:</label> <br>
-                <textarea id="texto-mensagem" name="message" placeholder="Escreva sua mensagem aqui..." required></textarea>
-                
-                <button type="submit">Enviar</button>
-            </form>
-        </section>
-
+                <h2>Me mande uma mensagem!!</h2>
+            
+                <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="476d0ba6-4e0c-4059-988a-628e18ddd7f7">
+                    
+                    <label for="nome">Seu nome:</label> <br>
+                    <input type="text" id="nome" name="name" placeholder="Digite seu nome" required>
+            
+                    <label for="texto-mensagem">Mensagem:</label> <br>
+                    <textarea id="texto-mensagem" name="message" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                    
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
 
         </aside>
-
 
         <footer class="rodape">
             © 2026 Murilo Marques · feito com HTML + CSS Grid
@@ -258,7 +249,6 @@
         });
     </script>
 
-    
     <script>
         const form = document.querySelector("#contact-form");
         const submitBtn = form.querySelector('button[type="submit"]');
@@ -296,7 +286,22 @@
         });
     </script>
 
-    
+    <script src="./dotwave.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            new DotWave({
+                container: '#fundo-particulas',
+                numDots: 150,
+                dotColor: '#064e3b',
+                backgroundColor: 'transparent',
+                dotMinSize: 1,
+                dotMaxSize: 3,
+                reactive: true,
+                zIndex: -1
+            });
+        });
+    </script>
+
 </body>
 
 </html>
