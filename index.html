@@ -260,18 +260,15 @@
 
     
     <script>
-        const form = document.querySelector("#contact-form")
+        const form = document.querySelector("#contact-form");
         const submitBtn = form.querySelector('button[type="submit"]');
-        const formData = new FormData(form)
         
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
         
             const formData = new FormData(form);
-            formData.append("access_key", "476d0ba6-4e0c-4059-988a-628e18ddd7f7");
         
             const originalText = submitBtn.textContent;
-        
             submitBtn.textContent = "Enviando...";
             submitBtn.disabled = true;
         
