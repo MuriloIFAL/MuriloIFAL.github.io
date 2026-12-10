@@ -1,4 +1,5 @@
-/** o Dotwave nao foi feito por mim, foi encontrado na internet e usado em meu repositório.
+/** o Dotwave nao foi feito por mim, foi encontrado na internet e usado em meu repositório.*/
+/*
 
  * DotWave.js - An Interactive Dot Canvas JavaScript Library
  * Creates animated dots that react to cursor movement
