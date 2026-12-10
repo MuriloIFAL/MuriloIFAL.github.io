@@ -39,16 +39,17 @@ body {
 }
 
 .cabecalho {
-    grid-area: cabecalho; 
+    grid-area: cabecalho;
     background: linear-gradient(135deg, var(--cor), var(--cor-escura));
     color: white;
-    padding: 20px 32px; 
+    padding: 24px 32px;
     border-radius: var(--raio);
     box-shadow: 0 5px 15px rgba(27, 77, 62, 0.2);
-    position: relative; 
-    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
 }
-
 .cabecalho h1 {
     margin: 0;
     font-size: clamp(1.6rem, 4vw, 2.4rem);
@@ -92,6 +93,7 @@ body {
     height: auto;
     cursor: pointer;
 }
+
 
 .principal { grid-area: principal; }
 .lateral { grid-area: lateral; }
@@ -223,7 +225,71 @@ h2 {
     z-index: 1; 
 }
 
-@media (max-width: 640px) {
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact-form label {
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: var(--cor-escura);
+    margin-bottom: -4px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: var(--cor);
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+}
+
+#contact-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#contact-form button {
+    background-color: var(--cor);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#contact-form button:hover:not(:disabled) {
+    background-color: var(--cor-escura);
+}
+
+#contact-form button:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+#contact-form button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
     .pagina {
         grid-template-columns: 1fr;
         grid-template-areas:
@@ -232,7 +298,12 @@ h2 {
             "lateral"
             "rodape";
     }
-    .cabecalho { text-align: center; padding: 24px 16px; }
-    .cabecalho nav { justify-content: center; }
-    .midia-spamton { position: static; margin: 15px auto 0; justify-content: center; }
+    .cabecalho {
+        flex-direction: column;
+        text-align: center;
+        padding: 24px 16px;
+    }
+    .cabecalho nav {
+        justify-content: center;
+    }
 }
