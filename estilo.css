@@ -9,8 +9,7 @@
   --borda: #86efac;        
   --raio: 12px;
 }
-
-* {
+- {
     box-sizing: border-box;
 }
 
@@ -20,30 +19,13 @@ html {
 
 body {
     margin: 0;
-    min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
     color: var(--texto);
     background-color: var(--fundo);
     line-height: 1.6;
 }
 
-#fundo-particulas {
-    position: relative;
-    min-height: 100vh;
-    width: 100%;
-}
-
-#fundo-particulas > canvas {
-    position: fixed !important;
-    top: 0;
-    left: 0;
-    z-index: 0 !important;
-    pointer-events: none;
-}
-
 .pagina {
-    position: relative;
-    z-index: 1;
     display: grid;
     grid-template-columns: 1fr 300px;
     grid-template-areas:
@@ -109,11 +91,6 @@ body {
     width: 115px;
     height: auto;
     cursor: pointer;
-    transition: transform 0.15s ease;
-}
-
-.gif:hover {
-    transform: scale(1.08);
 }
 
 .principal { grid-area: principal; }
@@ -145,7 +122,7 @@ h2 {
 }
 
 .principal p {
-    text-align: left;
+    text-align: justify;
 }
 
 .projeto {
@@ -224,79 +201,26 @@ h2 {
     text-decoration: underline;
 }
 
-/* Formulário de contato */
-#contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-#contact-form br {
-    display: none;
-}
-
-#contact-form label {
-    font-weight: bold;
-    font-size: 0.9rem;
-    color: var(--cor-escura);
-    margin-bottom: -4px;
-}
-
-#contact-form input,
-#contact-form textarea {
-    width: 100%;
-    padding: 10px 12px;
-    border: 1px solid var(--borda);
-    border-radius: 8px;
-    background-color: var(--fundo);
-    color: var(--texto);
-    font-family: inherit;
-    font-size: 0.95rem;
-    transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-#contact-form input:focus,
-#contact-form textarea:focus {
-    outline: none;
-    border-color: var(--cor);
-    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
-}
-
-#contact-form textarea {
-    min-height: 90px;
-    resize: vertical;
-}
-
-#contact-form button {
-    background-color: var(--cor);
-    color: white;
-    font-weight: bold;
-    border: none;
-    border-radius: 8px;
-    padding: 10px 16px;
-    cursor: pointer;
-    font-size: 0.95rem;
-    transition: background-color 0.2s, transform 0.1s;
-}
-
-#contact-form button:hover:not(:disabled) {
-    background-color: var(--cor-escura);
-}
-
-#contact-form button:active:not(:disabled) {
-    transform: scale(0.98);
-}
-
-#contact-form button:disabled {
-    opacity: 0.65;
-    cursor: not-allowed;
-}
-
 .rodape {
     text-align: center;
     color: #5c7065;
     padding: 8px;
     font-size: 0.9rem;
+}
+
+#fundo-particulas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.pagina {
+    position: relative;
+    z-index: 1; 
 }
 
 @media (max-width: 640px) {
@@ -308,18 +232,7 @@ h2 {
             "lateral"
             "rodape";
     }
-    .cabecalho { 
-        text-align: center; 
-        padding: 24px 16px; 
-    }
-    .cabecalho nav { 
-        justify-content: center; 
-    }
-    .midia-spamton { 
-        position: static; 
-        margin: 15px auto 0; 
-    }
-    .gif {
-        margin: 0 auto;
-    }
+    .cabecalho { text-align: center; padding: 24px 16px; }
+    .cabecalho nav { justify-content: center; }
+    .midia-spamton { position: static; margin: 15px auto 0; justify-content: center; }
 }
