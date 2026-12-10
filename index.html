@@ -286,6 +286,17 @@
         });
     </script>
 
+  
+    <script>
+        const fundo = document.getElementById('fundo-particulas');
+        document.addEventListener('mousemove', (e) => {
+            fundo.dispatchEvent(new Event('mouseenter'));
+            fundo.dispatchEvent(new MouseEvent('mousemove', {
+                clientX: e.clientX,
+                clientY: e.clientY
+            }));
+        });
+    </script>
     
     <script src="dotwave.js"></script>
     <script>
