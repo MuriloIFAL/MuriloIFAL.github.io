@@ -208,19 +208,6 @@ h2 {
     font-size: 0.9rem;
 }
 
-#fundo-particulas {
-    position: relative;
-    min-height: 100vh;
-    width: 100%;
-}
-
-#fundo-particulas > canvas {
-    position: fixed !important;
-    top: 0;
-    left: 0;
-    z-index: 0 !important;
-    pointer-events: none;
-}
 
 .pagina {
     position: relative;
@@ -239,4 +226,18 @@ h2 {
     .cabecalho { text-align: center; padding: 24px 16px; }
     .cabecalho nav { justify-content: center; }
     .midia-spamton { position: static; margin: 15px auto 0; justify-content: center; }
+}
+
+#fundo-particulas {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+}
+
+#fundo-particulas > canvas {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    z-index: 0 !important;
+    pointer-events: none;
 }
