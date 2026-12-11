@@ -1,8 +1,8 @@
  :root {
   --cor: #16a34a;          
-  --cor-escura: #064e3b;  
+  --cor-escura: #064E3B;  
   --destaque: #facc15;     
-  --texto: #111827;       
+  --texto: #064E3B;       
   --suave: #dcfce7;       
   --fundo: #EBFFEB;        
   --superficie: #B8FFD1;  
@@ -44,7 +44,7 @@ body {
     color: white;
     padding: 20px 32px; 
     border-radius: var(--raio);
-    box-shadow: 0 5px 15px rgba(27, 77, 62, 0.2);
+    box-shadow: 1rem 1rem 0.2rem rgba(27, 77, 62, 0.4);
     position: relative; 
     width: 100%;
 }
@@ -109,7 +109,7 @@ body {
     border: 1px solid var(--borda);
     border-radius: var(--raio);
     padding: 22px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    box-shadow: 0.4rem 0.4rem 0.2rem rgba(27, 77, 62, 0.4);
 }
 
 .cartao + .cartao {
@@ -203,7 +203,7 @@ h2 {
 
 .rodape {
     text-align: center;
-    color: #5c7065;
+    color: #324D3D;
     padding: 8px;
     font-size: 0.9rem;
 }
