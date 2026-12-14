@@ -9,7 +9,7 @@
   --borda: #86efac;        
   --raio: 12px;
 }
-- {
+* {
     box-sizing: border-box;
 }
 
