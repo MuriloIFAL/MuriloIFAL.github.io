@@ -26,6 +26,7 @@ body {
 }
 
 .pagina {
+    font-family: "Coves Bold";
     display: grid;
     grid-template-columns: 1fr 300px;
     grid-template-areas:
@@ -38,18 +39,20 @@ body {
     padding: 24px;
 }
 
-.cabecalho {
+.cabecalho { 
     grid-area: cabecalho; 
     background: linear-gradient(135deg, var(--cor), var(--cor-escura));
     color: white;
     padding: 20px 32px; 
     border-radius: var(--raio);
     box-shadow: 1rem 1rem 0.2rem rgba(27, 77, 62, 0.4);
-    position: relative; 
+    position: relative;
+    font-size: 1.2em;
     width: 100%;
 }
 
 .cabecalho h1 {
+    font-family: "Coves Bold";
     margin: 0;
     font-size: clamp(1.6rem, 4vw, 2.4rem);
 }
@@ -109,6 +112,7 @@ body {
     border: 1px solid var(--borda);
     border-radius: var(--raio);
     padding: 22px;
+    font-size: 1.2em;
     box-shadow: 0.4rem 0.4rem 0.2rem rgba(27, 77, 62, 0.4);
 }
 
@@ -141,12 +145,14 @@ h2 {
 
 .projeto h3 {
     margin: 0 0 6px;
+    font-size: 1.1em;
     color: var(--cor-escura);
 }
 
 .projeto ul {
     padding-left: 18px;
     margin: 10px 0 0;
+    font-size: 1em;
 }
 
 .projeto a {
@@ -177,7 +183,7 @@ h2 {
     border: 1px solid var(--borda);
     border-radius: 999px;
     padding: 4px 12px;
-    font-size: 0.85rem;
+    font-size: 1rem;
 }
 
 .contato {
@@ -231,10 +237,15 @@ h2 {
 }
 
 .rodape {
+    background-color: var(--fundo);
+    border-radius: 3%;
     text-align: center;
     color: #324D3D;
     padding: 8px;
+    width: fit-content;
+    margin: 0 auto; 
     font-size: 0.9rem;
+    border: 3px solid var(--cor);
 }
 
 #fundo-particulas {
@@ -294,7 +305,7 @@ h2 {
 
 #contact-form label {
     font-weight: bold;
-    font-size: 0.9rem;
+    font-size: 1.4rem;
     color: var(--cor-escura);
     margin-bottom: -6px; 
 }
@@ -351,5 +362,3 @@ h2 {
     cursor: not-allowed;
     transform: none;
 }
-
-
