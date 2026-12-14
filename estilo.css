@@ -198,7 +198,36 @@ h2 {
 
 .contato a:hover {
     color: var(--cor);
-    text-decoration: underline;
+}
+
+.contato a.glow-link {
+  position: relative;
+  display: inline; 
+  color: var(--cor-escura);
+  text-decoration: none;
+  padding-bottom: 3px; 
+}
+
+.contato a.glow-link::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2.5px; 
+  background: currentColor;
+  transition: width 0.25s ease, left 0.25s ease;
+}
+
+.contato a.glow-link:hover {
+  color: var(--cor);
+  text-decoration: none; 
+}
+
+.contato a.glow-link:hover::after,
+.contato a.glow-link:focus-visible::after {
+  width: 100%;
+  left: 0;
 }
 
 .rodape {
@@ -323,31 +352,4 @@ h2 {
     transform: none;
 }
 
-.contato a.glow-link {
-  position: relative;
-  display: inline-block; 
-  color: var(--cor-escura);
-  text-decoration: none;
-}
 
-.contato a.glow-link::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: -2px;
-  width: 0;
-  height: 2px;
-  background: currentColor;
-  transition: width 0.25s ease, left 0.25s ease;
-}
-
-.contato a.glow-link:hover {
-  color: var(--cor);
-  text-decoration: none; 
-}
-
-.contato a.glow-link:hover::after,
-.contato a.glow-link:focus-visible::after {
-  width: 100%;
-  left: 0;
-}
