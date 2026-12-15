@@ -5,7 +5,7 @@
   --texto: #064E3B;       
   --suave: #dcfce7;       
   --fundo: #EBFFEB;        
-  --superficie: #B8FFD1;  
+  --superficie: #b0ffcc;  
   --borda: #86efac;        
   --raio: 12px;
 }
@@ -184,6 +184,13 @@ h2 {
     border-radius: 999px;
     padding: 4px 12px;
     font-size: 1rem;
+    transition: 0.2s;
+}
+
+.habilidades li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(46, 139, 87, 0.25);
+    border-color: var(--cor);
 }
 
 .contato {
