@@ -245,7 +245,7 @@ h2 {
 
 .rodape {
     background-color: var(--fundo);
-    border-radius: 3%;
+    border-radius: var(--raio);
     text-align: center;
     color: #324D3D;
     padding: 8px;
