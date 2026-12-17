@@ -188,6 +188,7 @@ h2 {
 }
 
 .habilidades li:hover {
+    background-color: #ffffff;
     transform: translateY(-3px);
     box-shadow: 0 6px 16px rgba(46, 139, 87, 0.25);
     border-color: var(--cor);
